@@ -1,3 +1,4 @@
+cat > /Workspace/Projects/NLP/banking77-intent-classification/.gitignore <<'EOF'
 # Python
 __pycache__/
 *.py[cod]
@@ -28,8 +29,13 @@ build/
 dist/
 *.egg-info/
 
-# Transformer training checkpoints
+# Transformer checkpoints
 artifacts/transformer/checkpoints/
 
-# Large pretrained/fine-tuned model weights
-artifacts/transformer/distilbert-banking77-best/
+# Large model weights
+artifacts/transformer/**/model.safetensors
+artifacts/transformer/**/pytorch_model.bin
+
+# Duplicate model archives
+artifacts/transformer/*.zip
+EOF
