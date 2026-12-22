@@ -38,4 +38,4 @@ artifacts/transformer/**/pytorch_model.bin
 
 # Duplicate model archives
 artifacts/transformer/*.zip
-EOF
+artifacts/transformer/distilbert-banking77-best-colab/

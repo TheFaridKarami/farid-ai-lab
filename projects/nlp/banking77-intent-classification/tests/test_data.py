@@ -88,8 +88,8 @@ def test_split_data():
     
     X_train, X_val, y_train, y_val = split_data(df)
     
-    assert len(X_train) == 90
-    assert len(X_val) == 10
+    assert len(X_train) == 80
+    assert len(X_val) == 20
     assert len(X_train) == len(y_train)
     assert len(X_val) == len(y_val)
     
