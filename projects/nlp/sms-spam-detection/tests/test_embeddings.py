@@ -1,11 +1,9 @@
-from keras.layers import TextVectorization
+from src.config import GLOVE_PATH
 from src.embeddings import (
-    create_embedding_matrix,
     load_glove,
     train_fasttext,
     train_word2vec,
 )
-from src.config import GLOVE_PATH
 
 
 def test_create_embedding_matrix():

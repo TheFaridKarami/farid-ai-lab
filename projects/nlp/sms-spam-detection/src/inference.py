@@ -1,6 +1,5 @@
 import keras
 import tensorflow as tf
-
 from src.config import MODEL_DIR
 
 

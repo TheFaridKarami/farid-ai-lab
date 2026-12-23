@@ -1,4 +1,4 @@
-from src. inference import load_models, predict_messages
+from src.inference import load_models, predict_messages
 
 
 def test_load_model():
