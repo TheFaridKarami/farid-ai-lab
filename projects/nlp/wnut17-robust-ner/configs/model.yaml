@@ -1,0 +1,65 @@
+classic_ml:
+  logistic_regression:
+    max_iter: 1000
+    C: 1.0
+    class_weight: "balanced"
+    solver: "lbfgs"
+
+  crf:
+    algorithm: "lbfgs"
+    c1: 0.01
+    c2: 0.01
+    max_iterations: 1000
+    all_possible_transitions: true
+
+recurrent:
+  rnn:
+    embedding_dim: 100
+    hidden_dim: 128
+    num_layers: 1
+    dropout: 0.2
+    bidirectional: false
+
+  bilstm:
+    embedding_dim: 100
+    hidden_dim: 128
+    num_layers: 1
+    dropout: 0.3
+    bidirectional: true
+
+  bigru:
+    embedding_dim: 100
+    hidden_dim: 128
+    num_layers: 1
+    dropout: 0.3
+    bidirectional: true
+
+hybrid:
+  bilstm_crf:
+    embedding_dim: 100
+    hidden_dim: 128
+    num_layers: 1
+    dropout: 0.3
+
+transformer:
+  pretrained_model_name: "bert-base-cased"
+  max_length: 128
+  freeze_encoder: false
+  dropout: 0.1
+
+training:
+  seed: [13, 42, 123]
+
+  recurrent:
+    batch_size: 32
+    learning_rate: 1.0e-3
+    epochs: 50
+    patience: 5
+    grad_clip: 5.0
+
+  transformer:
+    batch_size: 16
+    learning_rate: 1.0e-5
+    epochs: 50
+    weight_decay: 0.01
+    warmup_ratio: 0.1

@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Environments and secrets
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# Testing and notebooks
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Hugging Face generated dataset caches
+data/raw/wnut17/*/cache-*.arrow
+
+# Large intermediate transformer checkpoint
+artifacts/checkpoints/bert_wnut17_best.pt

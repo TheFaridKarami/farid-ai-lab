@@ -1,0 +1,72 @@
+{
+  "builder_name": "parquet",
+  "citation": "",
+  "config_name": "default",
+  "dataset_name": "wnut_17",
+  "dataset_size": 1755985,
+  "description": "",
+  "download_size": 488475,
+  "features": {
+    "id": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "tokens": {
+      "feature": {
+        "dtype": "string",
+        "_type": "Value"
+      },
+      "_type": "List"
+    },
+    "ner_tags": {
+      "feature": {
+        "names": [
+          "O",
+          "B-corporation",
+          "I-corporation",
+          "B-creative-work",
+          "I-creative-work",
+          "B-group",
+          "I-group",
+          "B-location",
+          "I-location",
+          "B-person",
+          "I-person",
+          "B-product",
+          "I-product"
+        ],
+        "_type": "ClassLabel"
+      },
+      "_type": "List"
+    }
+  },
+  "homepage": "",
+  "license": "",
+  "size_in_bytes": 2244460,
+  "splits": {
+    "train": {
+      "name": "train",
+      "num_bytes": 1086206,
+      "num_examples": 3394,
+      "dataset_name": "wnut_17"
+    },
+    "validation": {
+      "name": "validation",
+      "num_bytes": 261334,
+      "num_examples": 1009,
+      "dataset_name": "wnut_17"
+    },
+    "test": {
+      "name": "test",
+      "num_bytes": 408445,
+      "num_examples": 1287,
+      "dataset_name": "wnut_17"
+    }
+  },
+  "version": {
+    "version_str": "0.0.0",
+    "major": 0,
+    "minor": 0,
+    "patch": 0
+  }
+}
